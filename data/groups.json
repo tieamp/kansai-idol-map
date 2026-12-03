@@ -222,7 +222,8 @@
       "xFollowers": 4968,
       "ytSubscribers": 1070,
       "website": "http://lilysic.com",
-      "agency": "ブルースプラッシュ"
+      "agency": "ブルースプラッシュ",
+      "schedule": "https://lilysic.com/php/schedule.php"
     },
     {
       "type": "group",
@@ -522,7 +523,8 @@
       "xFollowers": 1654,
       "ytSubscribers": 138,
       "website": "https://kamuro-idol.com",
-      "agency": "RING PRODUCTION"
+      "agency": "RING PRODUCTION",
+      "schedule": "https://timetreeapp.com/public_calendars/kamuro_official"
     },
     {
       "type": "group",
@@ -674,7 +676,8 @@
       "xFollowers": 3784,
       "ytSubscribers": 1510,
       "website": "https://irohasakura.com",
-      "agency": "SAKURA entertainment"
+      "agency": "SAKURA entertainment",
+      "schedule": "https://calendar.google.com/calendar/embed?src=ntmqnps75efd5dm9d45gkcbua4%40group.calendar.google.com"
     },
     {
       "type": "group",
@@ -709,7 +712,8 @@
       "xFollowers": 2466,
       "ytSubscribers": null,
       "website": "https://reve-ent.com/bemylove",
-      "agency": "Reve Entertainment"
+      "agency": "Reve Entertainment",
+      "schedule": "https://timetreeapp.com/public_calendars/bemylove_japan"
     },
     {
       "type": "group",
@@ -1002,7 +1006,8 @@
       "xFollowers": 2152,
       "ytSubscribers": 681,
       "website": "https://elevyz.ryzm.jp",
-      "agency": "Top Athlete Records"
+      "agency": "Top Athlete Records",
+      "schedule": "https://elevyz.ryzm.jp/live"
     },
     {
       "type": "group",
@@ -1060,7 +1065,8 @@
       "xFollowers": 741,
       "ytSubscribers": null,
       "website": "https://pryunetwinqlet.com",
-      "agency": "MINETTE"
+      "agency": "MINETTE",
+      "schedule": "https://pryunetwinqlet.com/schedule/"
     },
     {
       "type": "group",
@@ -1274,7 +1280,8 @@
       "formedYear": 2022,
       "xFollowers": 3664,
       "website": "https://kannagi-tokiusagi.com",
-      "agency": "i Cube Entertainment"
+      "agency": "i Cube Entertainment",
+      "schedule": "https://kannagi-tokiusagi.com/schedule/"
     },
     {
       "type": "group",
@@ -1299,7 +1306,8 @@
       "formedYear": 2023,
       "xFollowers": 2392,
       "website": "https://tmyproduction.com/artist/envy-paranoid/",
-      "agency": "TMY production"
+      "agency": "TMY production",
+      "schedule": "https://timetreeapp.com/public_calendars/envyparanoid"
     },
     {
       "type": "group",
@@ -1323,7 +1331,8 @@
       "formedYear": 2025,
       "xFollowers": 1591,
       "website": "https://linktr.ee/COCORIZE",
-      "agency": "TRY CROSS"
+      "agency": "TRY CROSS",
+      "schedule": "https://timetreeapp.com/public_calendars/cocorize_live"
     },
     {
       "type": "group",
@@ -1348,7 +1357,8 @@
       "formedYear": 2021,
       "xFollowers": 9948,
       "website": "https://ochamentalparty.com",
-      "agency": "CDC PRODUCTION"
+      "agency": "CDC PRODUCTION",
+      "schedule": "https://ochamentalparty.com/event.html"
     },
     {
       "type": "group",
@@ -1396,7 +1406,8 @@
       "formedYear": 2024,
       "xFollowers": 1544,
       "ytSubscribers": 453,
-      "website": "https://lopara.fanpla.jp"
+      "website": "https://lopara.fanpla.jp",
+      "schedule": "https://lopara.fanpla.jp/live_information/schedule/list"
     },
     {
       "type": "group",
@@ -1407,7 +1418,8 @@
       "formedYear": 2020,
       "xFollowers": 2065,
       "ytSubscribers": null,
-      "website": "https://sustain-music.net"
+      "website": "https://sustain-music.net",
+      "schedule": "https://sustain-music.net/show/"
     },
     {
       "type": "group",
@@ -1454,7 +1466,8 @@
       "formedYear": 2021,
       "xFollowers": 1546,
       "ytSubscribers": null,
-      "website": "https://myfairgirl.ryzm.jp"
+      "website": "https://myfairgirl.ryzm.jp",
+      "schedule": "https://myfairgirl.ryzm.jp/live"
     },
     {
       "type": "group",
